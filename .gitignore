@@ -1,0 +1,6 @@
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.env
+.DS_Store
+*.xcresult
